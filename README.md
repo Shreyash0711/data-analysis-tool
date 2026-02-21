@@ -206,19 +206,9 @@ company_shitz/
 
 ---
 
-## 📜 License
-
-This project is for internal/educational use.
-
----
-
 ## 🤝 Contributing
 
 1. Fork the repo
 2. Create a feature branch
 3. Make changes and test locally with `streamlit run main.py`
 4. Submit a pull request
-
----
-
-*Built with ❤️ using Streamlit, Pandas, and Groq AI*
